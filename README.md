@@ -86,7 +86,9 @@ This profile is intended to grow around hands-on labs, small security tools, tec
 
 | Certification | Issuer | Earned | Credential |
 |---|---|---:|---|
+| **CCNA** | CISCO | December 2026 | [Verify credential](https://www.credly.com/badges/abd98dfb-826f-4db1-8bcf-472327102cf0) |
 | **OSCP+** | OffSec | September 2026 | [Verify credential](https://credentials.offsec.com/9e4cca4c-3426-4da3-99b5-674600ec3a56#acc.awNcmBHX) |
+| **OSCP** | OffSec | September 2026 | [Verify credential](https://credentials.offsec.com/a7d351cd-f38d-4e28-aa1d-013850c3b7c5#acc.Zfkd7cL9) |
 | **CRTO** | Zero-Point Security | September 2026 | [Verify credential](https://certs.zeropointsecurity.co.uk/26613082-585a-46cd-b821-4a7aa3254a70#acc.8wj1Xzn2) |
 | **CARTP** | Altered Security | July 2026 | [Verify credential](https://www.credential.net/793a3d9c-a80b-47f7-9496-9720bdc8f8a1#acc.RNFywY8k) |
 | **CRTP** | Altered Security | February 2026 | [Verify credential](https://www.credential.net/994958d6-fe86-4b5c-a3c1-2332db6ece4a#acc.ZI0vPSMj) |
